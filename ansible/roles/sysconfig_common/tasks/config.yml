@@ -21,6 +21,8 @@
   loop:
     - src: fish
       dest: .config/fish
+    - src: ansible
+      dest: .config/ansible
     - src: git/gitconfig
       dest: .gitconfig
     - src: tmux/tmux.conf
