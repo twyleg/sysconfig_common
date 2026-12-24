@@ -33,7 +33,6 @@ set listchars=tab:\┆\ ,space:·
 syntax enable
 set termguicolors
 colorscheme onehalfdark
-let g:airline_theme='onehalfdark'
 set mouse=a
 
 
